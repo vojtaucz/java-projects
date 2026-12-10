@@ -5,7 +5,7 @@
 #
 **[LightPage](https://github.com/vojtaucz/LightPage)**
 
-An simple cms built javafx and javalin technology.
+A simple CMS built with JavaFX and Javalin.
 
 <img src="https://github.com/vojtaucz/LightPage/blob/main/docs/accounts.png" width="300px">
 
