@@ -7,6 +7,6 @@
 
 An simple cms built javafx and javalin technology.
 
-<img src="https://vojtechusela.xyz/photos/Fitlocker.png" width="300px">
+<img src="https://github.com/vojtaucz/LightPage/blob/main/docs/accounts.png" width="300px">
 
 # 
